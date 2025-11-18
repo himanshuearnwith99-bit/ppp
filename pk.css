@@ -1,0 +1,304 @@
+/* ---------------------------------------------------
+   GLOBAL RESET
+--------------------------------------------------- */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------------------------------------------------
+   BODY BACKGROUND
+--------------------------------------------------- */
+body{
+    background: url("pawan.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* ---------------------------------------------------
+   NAVBAR DESIGN
+--------------------------------------------------- */
+.navbar{
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.logo{
+    color: #ff7200;
+    font-size: 32px;
+    font-weight: bold;
+    text-shadow: 0 0 20px #ff7200;
+}
+
+.menu{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.menu li a{
+    text-decoration: none;
+    color: #00eaff;
+    font-size: 18px;
+    font-weight: bold;
+    text-shadow: 0 0 15px #00eaff;
+    transition: 0.3s;
+}
+
+.menu li a:hover{
+    color: white;
+}
+
+/* ---------------------------------------------------
+   SEARCH BOX
+--------------------------------------------------- */
+.search-box{
+    display: flex;
+    align-items: center;
+}
+
+.search-box input{
+    width: 200px;
+    height: 35px;
+    border: 1px solid #00eaff;
+    background: transparent;
+    padding: 10px;
+    color: #00eaff;
+}
+
+.search-box input::placeholder{
+    color: #00eaff;
+}
+
+.search-box button{
+    height: 35px;
+    width: 90px;
+    background: #ff7200;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* ---------------------------------------------------
+   MAIN HERO SECTION TEXT
+   (Heading: Thank You For Visiting P Technology)
+--------------------------------------------------- */
+.main-text{
+    position: absolute;
+    top: 30%;                    /* FIX: thoda upar shift */
+    left: 10%;
+    transform: translateY(-50%);
+    text-align: left;
+    max-width: 450px;
+    z-index: 3;                  /* FIX: section ke upar rahe */
+}
+
+.main-text h2{
+    font-size: 42px;
+    font-weight: 900;
+    color: white;
+    text-shadow: 0 0 10px #000;
+}
+
+.main-text p{
+    margin-top: 10px;
+    font-size: 18px;
+    color: white;
+}
+
+.join-btn{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 26px;
+    color: white;
+    border: 2px solid #ff7200;
+    border-radius: 8px;
+    background: rgba(255, 114, 0, 0.2);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.join-btn:hover{
+    background: #ff7200;
+}
+
+/* ---------------------------------------------------
+   LOGIN BOX (Hamesha TOP par rahe)
+--------------------------------------------------- */
+.phone-box{
+    position: absolute;
+    top: 35%;
+    right: 5%;
+    transform: translateY(-50%);
+    width: 280px;
+    background: rgba(0,0,0,0.45);
+    border-radius: 30px;
+    border: 3px solid #ff7200;
+    padding: 25px 0;
+    text-align: center;
+    z-index: 1100;          /* FIX: sabse upar */
+}
+
+.screen{
+    width: 85%;
+    margin: auto;
+}
+
+.screen h3{
+    color: #ff7200;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+.screen input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid #ff7200;
+    border-radius: 8px;
+    background: transparent;
+    color: white;
+}
+
+.login-btn{
+    width: 100%;
+    padding: 10px;
+    background: #ff7200;
+    color: white;
+    border: none;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.signup-text{
+    font-size: 14px;
+    margin-top: 10px;
+    color: white;
+}
+
+/* ---------------------------------------------------
+   SOCIAL ICONS (FIXED BOTTOM)
+--------------------------------------------------- */
+.social-box{
+    position: fixed;            /* FIX: sabse niche attach */
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 28px;
+    z-index: 1050;              /* login se neeche */
+}
+
+.social-box .i{
+    font-size: 36px;
+}
+
+.insta{ color:#ff00c8; }
+.tele{ color:#00eaff; }
+.tw{ color:#1da1f2; }
+.yt{ color:#ff0000; }
+
+/* ---------------------------------------------------
+   SECTION BOXES (Welcome, About, Services, Designs)
+--------------------------------------------------- */
+.section{
+    width: 80%;
+    margin: 320px auto 60px auto;   /* FIX: Welcome section ko niche push kiya */
+    padding: 40px;
+    background: rgba(0,0,0,0.55);
+    border-radius: 12px;
+    border-left: 4px solid #ff7200;
+    color: white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    backdrop-filter: blur(3px);
+    position: relative;
+    z-index: 1;
+}
+
+/* FIX: Sections ko paas rakha */
+.section + .section{
+    margin-top: 40px;
+}
+
+.section h1{
+    font-size: 35px;
+    margin-bottom: 15px;
+    color: #ff7200;
+    text-shadow: 0 0 15px #ff7200;
+}
+
+.section ul{
+    list-style: none;
+    margin-top: 10px;
+}
+
+.section ul li{
+    margin: 8px 0;
+    font-size: 18px;
+}
+
+/* ---------------------------------------------------
+   MOBILE RESPONSIVE
+--------------------------------------------------- */
+@media (max-width: 650px){
+
+    .navbar{
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .menu{
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    /* Hero text normal flow on small screens */
+    .main-text{
+        position: static;
+        text-align: center;
+        margin-top: 40px;
+        transform: none;
+        width: 100%;
+        z-index: 1;
+    }
+
+    /* Login box center on mobile */
+    .phone-box{
+        position: static;
+        width: 85%;
+        margin: 40px auto 0 auto;
+        transform: none;
+        z-index: 999;
+    }
+
+    /* Social icons bottom but smaller */
+    .social-box{
+        bottom: 12px;
+        gap: 20px;
+    }
+
+    .social-box .i{
+        font-size: 32px;
+    }
+
+    /* Mobile sections spacing */
+    .section{
+        width: 92%;
+        padding: 25px;
+        margin: 160px auto 30px auto;
+    }
+
+    .section + .section{
+        margin-top: 40px;
+    }
+}
